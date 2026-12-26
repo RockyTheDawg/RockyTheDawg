@@ -61,12 +61,16 @@ Always looking for opportunities to learn and grow!
 <h2 align="center">Connect With Me</h2>
 
 <p align="center">
-  <picture><img src="https://raw.githubusercontent.com/RockyTheDawg/rocksishungry/main/assets/discord-logo.png" width="35" alt="Discord logo"/></picture>
-  <br/>
-  <strong>Discord:</strong> <code>rockythedog</code>
+  <img src="https://cdn.simpleicons.org/discord/5865F2" width="23" alt="Discord"/>
+  &nbsp;
+  <b>Discord:</b> <code>rockythedog</code>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://t.me/RockyTheDawg">
+    <img src="https://cdn.simpleicons.org/telegram/229ED9" width="23" alt="Telegram"/>
+    &nbsp;
+    <b>Rocky's Telegram</b>
+  </a>
 </p>
-
----
 
 <div align="center">
 
